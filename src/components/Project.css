@@ -1,0 +1,136 @@
+.project {
+  max-width: 1600px;
+  margin: 3rem auto;
+  padding: 4.5rem;
+  background: linear-gradient(160deg, var(--bg-main), var(--bg-soft));
+  border-radius: 28px;
+}
+
+.project h2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.7rem;
+  margin-bottom: 2.6rem;
+  font-weight: 800;
+  font-size: 2.3rem;
+  letter-spacing: -0.03em;
+  color: var(--title-main);
+}
+
+.project-icon {
+  width: 28px;
+  height: 28px;
+  filter: invert(35%) sepia(76%) saturate(7473%)
+    hue-rotate(211deg) brightness(95%) contrast(92%);
+}
+
+.project-marquee-wrapper {
+  overflow: hidden;
+  width: 100%;
+  padding: 2rem 0;
+}
+
+.project-cards {
+  display: flex;
+  gap: 2.2rem;
+  width: max-content;
+  animation: project-marquee 38s linear infinite;
+  will-change: transform;
+}
+
+@keyframes project-marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+.project-card {
+  flex: 0 0 220px;
+  background: var(--card-bg);
+  border-radius: 18px;
+  border: 1px solid var(--border-soft);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  transition: transform 0.25s ease;
+  will-change: transform;
+}
+
+.project-card:hover {
+  transform: translateY(-6px) scale(1.04);
+}
+
+.github-icon {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 34px;
+  height: 34px;
+  background: var(--primary-dark);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.github-svg {
+  width: 16px;
+  height: 16px;
+  filter: invert(1);
+}
+
+.project-image-wrapper {
+  height: 135px;
+  background: var(--bg-main);
+  border-bottom: 1px solid var(--border-soft);
+}
+
+.project-image-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.project-content {
+  padding: 1.2rem 1.1rem 1.4rem;
+}
+
+.project-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+}
+
+.project-description {
+  margin-top: 0.45rem;
+  font-size: 0.84rem;
+  line-height: 1.55;
+  color: var(--text-muted);
+}
+
+.view-more {
+  margin-top: 0.8rem;
+  display: inline-flex;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--accent-soft);
+}
+
+@media (max-width: 600px) {
+  .project {
+    padding: 3rem 1.6rem;
+  }
+
+  .project-cards {
+    animation-duration: 26s;
+  }
+}
+
+@media (max-width: 400px) {
+  .project-cards {
+    animation-duration: 22s;
+  }
+}

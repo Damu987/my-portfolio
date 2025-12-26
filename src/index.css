@@ -1,0 +1,42 @@
+:root {
+  --bg-main: #eef4edff;          /* mint cream – main page background */
+  --bg-soft: #8da9c4ff;          /* powder blue – section background */
+  --card-bg: #13315cff;          /* oxford navy – card background */
+  --primary: #134074ff;          /* regal navy – primary buttons/links */
+  --primary-dark: #0b2545ff;     /* prussian blue – darker hover state */
+  --accent: #8da9c4ff;           /* powder blue – secondary buttons/highlights */
+  --accent-soft: #eef4edff;      /* mint cream – subtle accent backgrounds */
+  --success: #22c55e;            /* green for success messages */
+  --error: #ef4444;              /* red for errors */
+  --title-main: #0b2545ff;       /* prussian blue – headings */
+  --title-soft: #134074ff;       /* regal navy – subheadings */
+  --text-main: #13315cff;        /* oxford navy – paragraph text */
+  --text-muted: #8da9c4ff;       /* powder blue – secondary text */
+  --text-accent: #134074ff;      /* regal navy – links/buttons */
+  --border-soft: rgba(11, 37, 69, 0.1);  
+  --shadow-soft: 0 12px 28px rgba(11, 37, 69, 0.08);
+  --shadow-hover: 0 18px 40px rgba(11, 37, 69, 0.12);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: "Inter", system-ui, sans-serif;
+  background: var(--bg-main);
+  color: var(--text-main);
+  width: 100%; 
+}
+
+
+
+section {
+   padding: clamp(2rem, 8vw, 4rem) 0;
+}
+

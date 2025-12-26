@@ -1,0 +1,172 @@
+.project-detail-wrapper {
+  min-height: 100vh;
+  padding: 5rem 1.2rem;
+  display: flex;
+  justify-content: center;
+  background: linear-gradient(
+    180deg,
+    var(--accent-soft),
+    var(--primary)
+  );
+}
+
+.project-detail {
+  width: 100%;
+  max-width: 1200px;
+  background: #fff;
+  padding: 3.5rem 2rem;
+  border-radius: 24px;
+  border: 1px solid var(--border-soft);
+  box-shadow: var(--shadow-soft);
+  position: relative;
+}
+
+.back-btn {
+  background: var(--primary);
+  color: var(--accent-soft);
+  border: 1px solid var(--accent-soft);
+  border-radius: 999px;
+  padding: 0.45rem 1.1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.back-icon {
+  width: 18px;
+  height: 18px;
+  display: block;
+}
+
+.back-btn:hover {
+  background: var(--bg-main);
+  color: var(--primary);
+}
+
+.project-buttons {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+  justify-content: flex-end; 
+}
+
+.github-btn {
+  padding: 0.75em 1.6em;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: #fff;
+  background-color: var(--primary);
+  transition: transform 0.25s ease;
+}
+
+.github-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-hover);
+}
+
+.github-btn .icon {
+  width: 18px;
+  height: 18px;
+  filter: brightness(0) invert(1);
+}
+
+
+/* Project Title */
+.project-detail-title {
+  font-size: clamp(2.2rem, 4vw, 2.8rem);
+  font-weight: 800;
+  text-align: center;
+  color: var(--title-main);
+  margin-bottom: 1.8rem;
+  letter-spacing: -0.02em;
+}
+
+/* Project Image */
+.project-detail-image {
+  max-width: 900px;
+  margin: 2rem auto;
+  text-align: center;
+}
+
+.project-detail-image img {
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  box-shadow: var(--shadow-soft);
+}
+
+/* Description */
+.project-detail-description {
+  max-width: 900px;
+  margin: 0 auto;
+  font-size: 1.2rem;
+  line-height: 1.85;
+  color: var(--text-main);
+  padding-top: 2rem;
+  border-top: 1px solid var(--border-soft);
+}
+
+/* Tech Stack */
+.project-detail-tech {
+  max-width: 900px;
+  margin: 2rem auto 0 auto;
+  text-align: center;
+}
+
+.project-detail-tech h3 {
+  font-size: 1.4rem;
+  font-weight: 700;
+  margin-bottom: 1.2rem;
+  color: var(--title-soft);
+}
+
+.project-detail-tech ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+  list-style: none;
+}
+
+.project-detail-tech li {
+  padding: 0.45rem 0.9rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 999px;
+  background: var(--bg-main);
+  border: 1px solid var(--border-soft);
+  color: var(--text-main);
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .project-detail {
+    padding: 2.5rem 1.8rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .project-detail-title {
+    font-size: 2rem;
+  }
+
+  .project-detail-description {
+    font-size: 0.98rem;
+  }
+
+  .header-button-container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.8rem;
+  }
+}
